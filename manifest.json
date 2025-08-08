@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Facebook Reel Blocker",
+  "version": "1.0",
+  "description": "Automatically redirects Facebook Reels back to the main page.",
+  "content_scripts": [
+    {
+      "matches": ["https://www.facebook.com/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ],
+  "host_permissions": [
+    "https://www.facebook.com/*"
+  ]
+}
